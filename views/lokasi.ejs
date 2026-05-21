@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lokasi - Angkringan Caki</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Satisfy&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { 'gold': '#f39c12', 'dark-navy': '#0f172a' },
+                    fontFamily: { 'jakarta': ['Plus Jakarta Sans', 'sans-serif'], 'satisfy': ['Satisfy', 'cursive'] }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-dark-navy text-white font-jakarta antialiased min-h-screen pt-24">
+
+    <!-- Navbar -->
+    <nav class="fixed top-0 w-full z-50 backdrop-blur-xl bg-slate-900/60 border-b border-white/5 px-6 py-5">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="text-2xl font-bold italic">Angkringan <span class="font-satisfy text-gold not-italic">Caki</span></div>
+            <div class="hidden md:flex space-x-8 text-xs font-bold uppercase tracking-widest">
+                <a href="/" class="hover:text-gold transition-colors">Home</a>
+                <a href="/menu" class="hover:text-gold transition-colors">Menu</a>
+                <a href="/lokasi" class="text-gold">Lokasi</a>
+            </div>
+            <a href="/menu" class="bg-gold text-black px-4 py-2 rounded-full font-bold text-[10px] uppercase tracking-widest">Pesan Sekarang</a>
+        </div>
+    </nav>
+
+    <main class="max-w-7xl mx-auto px-6 py-12">
+        <div class="text-center mb-16">
+            <h1 class="text-5xl md:text-6xl font-black mb-4 tracking-tighter uppercase">Temukan <span class="text-gold italic font-satisfy capitalize tracking-normal">Kami</span></h1>
+            <p class="text-white/40 max-w-md mx-auto">Kunjungi gerai kami untuk menikmati suasana angkringan yang asik dan estetik.</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+            <!-- Kartu Info -->
+            <div class="space-y-6 animate-[fadeInLeft_1s_ease-out]">
+                <div class="bg-white/5 border border-white/10 p-8 rounded-[2.5rem] backdrop-blur-xl">
+                    <div class="flex items-start gap-6 mb-8">
+                        <div class="w-12 h-12 bg-gold/10 rounded-2xl flex items-center justify-center text-gold shrink-0">
+                            <i class="fas fa-map-marker-alt text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-sm font-black text-gold uppercase tracking-widest mb-2">Alamat</h3>
+                            <p class="text-xl font-bold leading-relaxed">Jalan Merpati Sakti, Kec. Tampan, Kota Pekanbaru, Riau.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-6 mb-8">
+                        <div class="w-12 h-12 bg-gold/10 rounded-2xl flex items-center justify-center text-gold shrink-0">
+                            <i class="fas fa-clock text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-sm font-black text-gold uppercase tracking-widest mb-2">Jam Operasional</h3>
+                            <p class="text-lg font-bold">Setiap Hari: 12.30 - 04.00 WIB</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-6">
+                        <div class="w-12 h-12 bg-gold/10 rounded-2xl flex items-center justify-center text-gold shrink-0">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-sm font-black text-gold uppercase tracking-widest mb-2">Social Media</h3>
+                            <p class="text-lg font-bold">@angkringancaki</p>
+                        </div>
+                    </div>
+                </div>
+
+                <a href="https://wa.me/6281234567890" target="_blank" 
+                   class="flex items-center justify-center gap-4 w-full bg-[#25d366] hover:bg-[#1fb355] text-white font-black py-6 rounded-[2rem] transition-all shadow-xl shadow-green-900/20 uppercase tracking-widest">
+                    <i class="fab fa-whatsapp text-2xl"></i> Hubungi via WhatsApp
+                </a>
+            </div>
+
+            <!-- Peta -->
+            <div class="relative group animate-[fadeInRight_1s_ease-out]">
+                <div class="absolute -inset-1 bg-gradient-to-r from-gold/50 to-orange-600/50 rounded-[3rem] blur opacity-25 group-hover:opacity-50 transition duration-1000"></div>
+                <div class="relative bg-slate-900 border border-white/10 p-3 rounded-[3rem] overflow-hidden shadow-2xl h-[500px]">
+                    <iframe 
+                        class="w-full h-full rounded-[2.2rem] grayscale contrast-125 invert opacity-80"
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.691780512615!2d101.3732431!3d0.4578137!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31d5a90623a669e7%3A0xc3f58a7f9a86851b!2sJl.%20Merpati%20Sakti%2C%20Pekanbaru!5e0!3m2!1sid!2sid!4v1714400000000!5m2!1sid!2sid" 
+                        style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="py-12 border-t border-white/5 text-center mt-12">
+        <p class="text-[10px] text-white/20 uppercase tracking-[0.5em] font-bold">&copy; 2026 Angkringan Caki. All Rights Reserved.</p>
+    </footer>
+
+    <style>
+        @keyframes fadeInLeft { from { opacity: 0; transform: translateX(-30px); } to { opacity: 1; transform: translateX(0); } }
+        @keyframes fadeInRight { from { opacity: 0; transform: translateX(30px); } to { opacity: 1; transform: translateX(0); } }
+    </style>
+
+</body>
+</html>
